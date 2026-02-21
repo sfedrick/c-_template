@@ -1,0 +1,5 @@
+module(name = "opencv_cpp_template")
+
+bazel_dep(name = "rules_cc", version = "0.2.14")
+
+bazel_dep(name = "opencv", version = "4.13.0.bcr.1") # Use a current version
